@@ -1,0 +1,228 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: sans-serif;
+  line-height: 1.4;
+}
+article {
+  font-family: sans-serif;
+  font-size: 16px;
+  border: 4px solid black;
+  width: 825px;
+  margin: 50px auto;
+  position: relative;
+}
+
+h2 {
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  background-color: #f7f7f7;
+  padding: 15px;
+  position: relative;
+  grid-column: 1 / -1;
+  /*   margin-top:0; */
+  /*   margin-bottom:0; */
+}
+.img {
+  margin-bottom: 0;
+}
+strong {
+  font-size: 24px;
+  /*   margin-top: 0; */
+  /*   margin-bottom:0; */
+  /*   padding-top:0; */
+}
+/* .price {
+  float:left;
+} */
+
+.free {
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 12px;
+  color: #777;
+}
+.ready {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+a {
+  margin-top: 20px;
+}
+a:link,
+a:visited {
+  color: black;
+  margin-top: 20px;
+}
+a:hover,
+a:active {
+  text-decoration: none;
+}
+h3 {
+  text-transform: uppercase;
+  font-size: 16px;
+  font-family: sans-serif;
+  /*   margin-top: 30px; */
+  margin-bottom: 15px;
+}
+ul {
+  list-style: square;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+button {
+  color: white;
+  background-color: black;
+  font-size: 20px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 4px solid black;
+  padding: 15px;
+  width: 100%;
+  height: 60px;
+}
+button:hover {
+  color: black; /*#000 */
+  background-color: white;
+}
+li {
+  margin-bottom: 10px;
+}
+/* /* .sal { 
+  background-color:red;
+  color:white;
+  position:absolute;
+  top:40px;
+  left:330px
+} */
+h2::before {
+  content: "SALE";
+  background-color: #ec2f2f;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  display: inline-block;
+  padding: 7px 15px;
+  position: absolute;
+  top: -17px;
+  left: -38px;
+  /*    width: 8em; */
+  /*     word-wrap: break-word; */
+  /*     columns: 5; */
+  /*   column-gap: 0.5em;  */
+  letter-spacing: 2px;
+}
+/* .red {
+  color:red;
+} */
+/* .sale {
+  background-color:#ec2f2f;
+  color:#fff;
+  font-size:12px;
+  text-transform:uppercase;
+  font-weight:bold;
+  padding:7px  15px;
+  display: inline-block;
+  position: absolute;
+  top:-17px;
+  left:-34px;
+    letter-spacing:2px;
+
+} */
+.color {
+  background-color: #000;
+  height: 22px;
+  width: 22px;
+  /* display: inline-block; */
+  /* margin-right: 10px; */
+}
+.color-blue {
+  background-color: #1098ad;
+  /*   color:#1098ad; */
+}
+.color-red {
+  background-color: red;
+}
+.color-yellow {
+  background-color: yellow;
+}
+.color-green {
+  background-color: green;
+}
+.color-brown {
+  background-color: brown;
+}
+.conta {
+  /*   width:243px;
+  float:left;
+  padding-left: 40px;
+  padding-top:20px;
+  margin-right:40px; */
+  /*   box-sizing:border-box; */
+  /* how to divide width for all contents to make it sideby side on layout ==>(825-8-250(image)-80)/2   */
+} /*
+.imag {
+  width:200;
+  float:left;
+}
+.side {
+  width:243px;
+  float:left;
+  margin-left:40px;
+margin-top:20px;
+}
+
+.free{
+  float:right;
+  margin-top:8px;
+  box-sizing:border-box;
+  margin-bottom:0;
+}
+.ready {
+  clear:both;
+}
+.clearfix::after {
+  contentt:"";
+  clear:both;
+  display:block;
+} */
+/* .clearfix {
+  display:flex;
+  flex-grow: 1;
+  gap:20px;
+} */
+/* .product {
+  display:flex;
+} */
+/* .side {
+display: flex;
+} */
+.product-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.colors {
+  display: flex;
+  gap: 10px;
+}
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr 1fr;
+  column-gap: 40px;
+  /* row-gap: 10px; */
+  /* align-items: center; */
+}
+button {
+  grid-column: 1 / -1;
+}
+.side {
+  margin-top: 20px;
+}
+.product-description {
+  margin-top: 20px;
+}

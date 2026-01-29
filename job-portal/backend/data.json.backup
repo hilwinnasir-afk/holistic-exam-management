@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "sitgg",
+      "email": "sit@outlook.com",
+      "password_hash": "$2a$10$iXAqsDdu0pDfbMa6ibQOsOcvAbbqvZq48vEGAb8OgqWSt2zETadcK",
+      "role": "JOB_SEEKER",
+      "created_at": "2026-01-18T14:58:39.974Z"
+    },
+    {
+      "id": 2,
+      "name": "uyt",
+      "email": "gytfdr@oiugy.com",
+      "password_hash": "$2a$10$UD.PEc7oU16puX52mF7bT.THMOe0zkh7ZNlxQN6rrEEU5fqe19NzG",
+      "role": "EMPLOYER",
+      "created_at": "2026-01-18T14:59:26.095Z"
+    },
+    {
+      "id": 3,
+      "name": "sdf",
+      "email": "erw@aodf.com",
+      "password_hash": "$2a$10$1d/adX/NUn8lJdbLfOoAI.npyy0eflQRo5SuJJK0TFoeNdoPt18lq",
+      "role": "JOB_SEEKER",
+      "created_at": "2026-01-24T14:41:46.625Z"
+    },
+    {
+      "id": 4,
+      "name": "sd",
+      "email": "stgobu@outlook.com",
+      "password_hash": "$2a$10$dQeuQOSVBYHIAd2zDDGG6uVD4QXeXJnYiZFiFysMGigY1uLWdpFDi",
+      "role": "JOB_SEEKER",
+      "created_at": "2026-01-24T14:42:30.326Z"
+    },
+    {
+      "id": 5,
+      "name": "sit",
+      "email": "ssr@oul.com",
+      "password_hash": "$2a$10$oMuYRvD0EAeEQgGi7cs3bOe3yK3qKYKpIx9NF0Zm/.dzO4/Qs6sdC",
+      "role": "JOB_SEEKER",
+      "created_at": "2026-01-28T18:28:02.630Z"
+    }
+  ],
+  "jobSeekerProfiles": [],
+  "employerProfiles": [],
+  "jobs": [],
+  "applications": [],
+  "counters": {
+    "users": 6,
+    "jobSeekerProfiles": 1,
+    "employerProfiles": 1,
+    "jobs": 1,
+    "applications": 1
+  }
+}
